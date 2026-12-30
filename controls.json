@@ -1,0 +1,20 @@
+[
+ ["admin",1,"Privileged accounts","Require passkeys or security keys for email, DNS, GitHub, hosting and admin access. Review the enrollment and recovery roster."],
+ ["access",1,"Authorization","Deny by default and check ownership on every server action. Review passing cross-account denial tests in CI."],
+ ["keys",1,"Credentials","Move secrets to a secret manager and revoke exposed keys. Review a redacted Gitleaks result and rotation records."],
+ ["database",1,"Database access","Use private networking or restricted access and least privilege. Verify grants and tenant isolation tests, including RLS where used."],
+ ["patch",1,"Security updates","Review Dependabot and Trivy advisories. Patch affected components, rebuild and confirm the deployed version."],
+ ["recovery",1,"Recovery","Keep isolated encrypted backups. Record a successful restore in a separate environment and elapsed recovery time."],
+ ["edge",2,"Firewall and DDoS protection","Enable managed WAF and DDoS protection. Review active rules and false positives in provider logs."],
+ ["origin",2,"Origin restrictions","Restrict origin ingress to the trusted proxy or private tunnel. Inspect firewall rules and origin authentication settings."],
+ ["limits",2,"Abuse and cost limits","Set account and network quotas on login, recovery, signup and expensive operations. Verify throttling in local tests and cost alerts."],
+ ["bots",2,"Automation controls","Apply risk-based challenges on sensitive forms. Check server-side validation and legitimate user completion rates."],
+ ["sessions",2,"Sessions","Use Secure, HttpOnly and appropriate SameSite cookies. Verify logout revocation, session renewal and CSRF controls in tests."],
+ ["input",2,"Input handling","Validate request schemas and use parameterized database queries. Review unit tests for invalid input."],
+ ["uploads",2,"Uploads","Limit size and allowed types, isolate storage and prevent execution. Review storage policies and upload tests."],
+ ["delivery",2,"Deployment pipeline","Protect release branches, minimize CI permissions and enable Semgrep or equivalent checks. Review the latest build and approval rules."],
+ ["alerts",2,"Detection","Centralize redacted security logs. Check delivery of a test alert for privilege changes, unusual exports or authentication spikes."],
+ ["response",2,"Incident readiness","Document containment, session revocation and key rotation. Record a tabletop exercise with assigned owners."],
+ ["availability",3,"Availability","Monitor uptime, latency and error rates. Confirm an alert reaches the on-call owner."],
+ ["transport",2,"HTTP upgrade and TLS coverage","Review HTTPS redirect settings and certificate renewal alerts for all owned hosts. Check the last renewal record."]
+]

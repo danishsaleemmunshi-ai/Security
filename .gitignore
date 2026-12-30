@@ -1,0 +1,5 @@
+reports/
+config.local.json
+evidence.local.json
+.env*
+node_modules/
